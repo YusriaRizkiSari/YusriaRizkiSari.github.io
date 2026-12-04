@@ -46,9 +46,10 @@ img {
     border-radius: 50%;
     border: 5px solid #ff8fab;
     display: block;
-    margin: 0 auto;
+    margin: 0 auto 20px auto;
 }
 
 form {
     text-align: center;
+    margin-top: 20px;
 }
