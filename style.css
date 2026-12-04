@@ -45,4 +45,10 @@ img {
     object-fit: cover;
     border-radius: 50%;
     border: 5px solid #ff8fab;
+    display: block;
+    margin: 0 auto;
+}
+
+form {
+    text-align: center;
 }
